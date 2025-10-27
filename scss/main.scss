@@ -1,0 +1,30 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(61, 61, 155);
+  color: white;
+  text-align: center;
+}
+
+.main-title {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #000;
+}
+
+.amount {
+  width: 80%;
+  margin: 50px auto;
+}
+
+.food-list {
+  display: flex;
+  justify-content: space-between;
+}
+.hint {
+  color: red;
+}
